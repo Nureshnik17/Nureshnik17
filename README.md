@@ -4,6 +4,10 @@
 
 I work on Linux infrastructure, CI/CD pipelines, and production troubleshooting. I started in embedded systems, where I learned to follow a problem across hardware, firmware, and software. I take the same approach to infrastructure: trace the failure, fix the cause, and verify the result.
 
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/dmytro-korkhov/)
+
 ## Selected work
 
 ### Production e-commerce migration | DigitalOcean
@@ -27,8 +31,8 @@ The projects above are described without client names, private source code, or i
 | Area | Tools and experience |
 | --- | --- |
 | Cloud infrastructure | AWS: EC2, ECS, ECR, S3, CloudFront, RDS, IAM; DigitalOcean |
-| Linux and web infrastructure | Ubuntu, Debian, Nginx, Apache, PHP-FPM, PM2, Cloudflare, DNS, TLS |
-| CI/CD and automation | GitHub Actions, Jenkins, GitLab CI/CD, Git, Bash |
+| Linux and web infrastructure | Ubuntu, Debian, Nginx, Apache, PHP-FPM, PM2, Cloudflare |
+| CI/CD and automation | GitHub Actions, Jenkins, GitLab CI/CD, Git |
 | Infrastructure as code and configuration | Terraform, Ansible |
 | Containers and orchestration | Docker, Docker Compose, Kubernetes, Helm |
 | Monitoring and troubleshooting | CloudWatch, Prometheus, Grafana, Sentry, application and proxy logs |
@@ -52,6 +56,3 @@ The projects above are described without client names, private source code, or i
 
 I'm open to DevOps, SRE, and cloud infrastructure roles in the Charlotte area and to remote roles across the U.S. I'm especially interested in teams that automate releases and give engineers responsibility for how services run after deployment.
 
-## Contact
-
-[Connect with me on LinkedIn](https://www.linkedin.com/in/dmytro-korkhov/)
